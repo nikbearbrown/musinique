@@ -8,3 +8,5 @@ Start with the [production workflow](skills/music-production/SKILL.md). Before r
 
 The toolkit uses Python 3 and FFmpeg for local analysis. It does not require an ACE, Suno, or distributor account for track review. No uploading, purchases, cloning, production master edits, or publishing are automatic. The repository includes no private audio or project sessions.
 
+
+Earlier repository history: [Musinique legacy](https://github.com/nikbearbrown/musinique-legacy).

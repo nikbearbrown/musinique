@@ -29,7 +29,7 @@ def midi(path):
     end=8+int.from_bytes(b[4:8],"big"); tracks=[]
     while end+8<=len(b):
         size=int.from_bytes(b[end+4:end+8],"big"); tr=b[end+8:end+8+size]; end+=8+size; i=0; status=0
-        names=[]; counts=collections.Counter(); keys=[]; velocities=[]; programs=set()
+        names=[]; counts=collections.Counter(); keys=[]; velocities=[]; programs=set(); controllers=collections.Counter(); bends=0
         def vlq(idx):
             n=0
             while True:
@@ -47,10 +47,12 @@ def midi(path):
             k=status&240; ch=(status&15)+1
             if k not in (128,144,160,176,192,208,224): raise ValueError(f"Unsupported MIDI event: {status}")
             if k==192:programs.add((ch,tr[i]))
+            if k==176:controllers[tr[i]]+=1
+            if k==224:bends+=1
             if k==144 and tr[i+1]:
                 counts[ch]+=1; keys.append(tr[i]);velocities.append(tr[i+1])
             i+=1 if k in (192,208) else 2
-        tracks.append({"labels":names,"note_ons":sum(counts.values()),"by_channel":dict(counts),"programs_zero_based":sorted(programs),"pitch_range":[min(keys),max(keys)] if keys else None,"velocity_range":[min(velocities),max(velocities)] if velocities else None})
+        tracks.append({"labels":names,"note_ons":sum(counts.values()),"by_channel":dict(counts),"programs_zero_based":sorted(programs),"controller_event_counts":dict(controllers),"pitch_bend_events":bends,"pitch_range":[min(keys),max(keys)] if keys else None,"velocity_range":[min(velocities),max(velocities)] if velocities else None})
     return {"note_ons":sum(t["note_ons"] for t in tracks),"tracks":tracks}
 def paths(source):
     return {r: source/"suno-stems"/(stem+".wav") for r,stem in ROLES.items()}

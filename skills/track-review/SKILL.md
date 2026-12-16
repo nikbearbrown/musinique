@@ -18,3 +18,5 @@ python3 skills/track-review/track_review.py /path/to/song audition strings 75 95
 
 An analysis run only reads sources. The audition command writes two decoded-checked MP3s and a JSON comparison receipt; use a fresh output folder. Do not commit project-specific sources or outputs into this repository.
 
+
+See [instrument auditions](../../docs/instrument-auditions.md) before evaluating a plug-in or replacement.
