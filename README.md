@@ -10,3 +10,5 @@ The toolkit uses Python 3 and FFmpeg for local analysis. It does not require an 
 
 
 Earlier repository history: [Musinique legacy](https://github.com/nikbearbrown/musinique-legacy).
+
+For reproducible input and listening checks, see the [ACE Studio benchmark datasets](benchmarks/README.md).
