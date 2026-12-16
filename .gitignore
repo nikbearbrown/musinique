@@ -1,0 +1,8 @@
+__pycache__/
+*.wav
+*.mp3
+*.mid
+*.acep
+*.mp4
+private/
+

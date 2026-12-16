@@ -1,0 +1,36 @@
+{
+  "song": "Example Song (synthetic)",
+  "version": "example-1",
+  "assets": [
+    {
+      "id": "lyrics",
+      "kind": "original lyrics",
+      "origin": "human",
+      "evidence_status": "self_reported",
+      "rights_status": "pending"
+    },
+    {
+      "id": "demo",
+      "kind": "generated performance",
+      "origin": "ai",
+      "evidence_status": "verified",
+      "rights_status": "pending"
+    }
+  ],
+  "steps": [
+    {
+      "id": "generate",
+      "action": "Generate candidate performance from artist lyrics",
+      "actor": "ai",
+      "inputs": [
+        "lyrics"
+      ],
+      "outputs": [
+        "demo"
+      ],
+      "date": null,
+      "tool": "Music generation service",
+      "evidence_status": "verified"
+    }
+  ]
+}

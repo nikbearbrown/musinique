@@ -1,0 +1,142 @@
+{
+  "type": "object",
+  "required": [
+    "song",
+    "version",
+    "assets",
+    "steps"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "song": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "origin",
+          "evidence_status",
+          "rights_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "origin": {
+            "enum": [
+              "human",
+              "ai",
+              "mixed",
+              "external",
+              "unknown"
+            ]
+          },
+          "evidence_status": {
+            "enum": [
+              "verified",
+              "self_reported",
+              "inferred",
+              "unknown"
+            ]
+          },
+          "rights_status": {
+            "enum": [
+              "verified",
+              "pending",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "sha256": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "action",
+          "actor",
+          "inputs",
+          "outputs",
+          "date",
+          "tool",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "actor": {
+            "enum": [
+              "human",
+              "ai",
+              "mixed",
+              "automated_non_ai",
+              "unknown"
+            ]
+          },
+          "inputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "outputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tool": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_status": {
+            "enum": [
+              "verified",
+              "self_reported",
+              "inferred",
+              "unknown"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
