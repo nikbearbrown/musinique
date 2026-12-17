@@ -1,14 +1,26 @@
+<p align="center"><img src="assets/musinique-logo.svg" alt="Musinique headphones and M logo" width="130"></p>
+
 # Musinique
 
-A skill set for making, finishing, documenting, releasing, and promoting AI-enhanced music.
+**The art is yours. AI is a tool.** We make tools for independent musicians, poets, and artists using AI.
 
-Start with the [production workflow](skills/music-production/SKILL.md). Before rebuilding a stem, run [track review](skills/track-review/SKILL.md). Keep a [provenance ledger](skills/music-provenance/SKILL.md) from the first recording through delivery. Use [release and promotion](skills/music-release-and-promotion/SKILL.md) once the artist has approved a master.
+## You Pick the Sound
 
-**Production rule:** keep the simplest arrangement that serves the song. Analyze files, not screenshots. Render short, matched comparisons at disputed moments. A person makes the final musical call.
+Rebuild a listening test, compare virtual instruments by ear, and keep your own grades.
 
-The toolkit uses Python 3 and FFmpeg for local analysis. It does not require an ACE, Suno, or distributor account for track review. No uploading, purchases, cloning, production master edits, or publishing are automatic. The repository includes no private audio or project sessions.
+1. [Download the toolkit](https://github.com/nikbearbrown/musinique/archive/refs/heads/main.zip) and unzip it.
+2. [Start with the Bach violin test](benchmarks/vicond-bach-violin/README.md): same human recording, same MIDI phrase, your choice of instrument.
+3. [Find another benchmark](benchmarks/README.md) or [run a research prompt](prompts/README.md) to gather new recordings, scores, and MIDI.
 
+## Make and release music
 
-Earlier repository history: [Musinique legacy](https://github.com/nikbearbrown/musinique-legacy).
+| I want to… | Start here |
+| --- | --- |
+| Produce or rebuild a recording | [Music production](skills/music-production/SKILL.md) |
+| Decide which stems and instruments to keep | [Track review](skills/track-review/SKILL.md) |
+| Record what the artist and AI each contributed | [Provenance](skills/music-provenance/SKILL.md) |
+| Release and promote an approved master | [Release and promotion](skills/music-release-and-promotion/SKILL.md) |
 
-For reproducible input and listening checks, see the [ACE Studio benchmark datasets](benchmarks/README.md).
+The toolkit uses local Python and FFmpeg. You supply your own instrument or plug-in to render MIDI. It does not upload, purchase, clone a voice, or publish automatically. No private masters or session files are included.
+
+[Musinique.com](https://www.musinique.com/) · [YouTube @Musinique](https://www.youtube.com/@Musinique) · [Earlier repository history](https://github.com/nikbearbrown/musinique-legacy)
