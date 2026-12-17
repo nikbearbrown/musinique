@@ -12,3 +12,9 @@ Start with the observed MIDI and a musical role. Check separate programs and cha
 Use the same passage in the mix, same underlying arrangement, and matched playback level before judging tone. If a plug-in is a serious candidate, load and export it on the actual system; verify routing, note offsets, stability, cost and license separately. No catalog ranking or fixed buy list. Prefer the resources already installed; use a separate DAW through [ACE Bridge](https://docs.acestudio.ai/daw-integration/ace-bridge-2) only if verified routing or performance requires it.
 
 ACE's [official plug-in guidance](https://github.com/BeatMagic/acestudio_agent_plugin/tree/main/skills/ace-studio-audio-plugins) documents VST3/AU hosting. Inspect the installed library directly rather than assuming that an online list is complete. Native instruments and third-party sample or synthesis playback should be identified separately in provenance; changing instruments does not remove the obligation to disclose prior AI use accurately.
+
+## Finding human references
+
+Start with a strong human recording of the same phrase. Prefer recorded performance MIDI when it exists; otherwise align the score to the recording for estimated note timing. For example, the Vicond Bach audition uses score pitches and timing estimated from the recorded performance. It does not capture a player's bowing or vibrato. Keep the reference fixed, use the same MIDI for every candidate, and match playback loudness. Check recording, score-edition, and MIDI rights separately before publishing.
+
+Use the copy-and-paste [open music research prompt](../prompts/find-open-music-for-midi-instrument-tests.md) in Grok or another web-enabled assistant. See the [prompt index](../prompts/README.md) for other reusable research instructions.
