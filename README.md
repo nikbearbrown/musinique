@@ -17,6 +17,8 @@ Rebuild a listening test, compare virtual instruments by ear, and keep your own 
 | I want to… | Start here |
 | --- | --- |
 | Produce or rebuild a recording | [Music production](skills/music-production/SKILL.md) |
+| Prepare a pronunciation copy of lyrics | [RESPell](skills/respell/SKILL.md) |
+| Write a producer brief and performance tags | [Session Notes](skills/session-notes/SKILL.md) |
 | Decide which stems and instruments to keep | [Track review](skills/track-review/SKILL.md) |
 | Record what the artist and AI each contributed | [Provenance](skills/music-provenance/SKILL.md) |
 | Release and promote an approved master | [Release and promotion](skills/music-release-and-promotion/SKILL.md) |
